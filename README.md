@@ -5,7 +5,7 @@
 
 ## About me
 
-I'm a Computer Science student at the Federal University of Goiás (UFG), Brazil, with experience in mobile development and programming education.
+I'm a Computer Science student at the Federal University of Goiás (UFG), Brazil, with experience in mobile development.
 
 - Computer Science undergraduate at UFG.
 - Interested in Artificial Intelligence, Machine Learning and Computer Vision.
