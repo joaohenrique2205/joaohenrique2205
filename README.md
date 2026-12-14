@@ -32,10 +32,7 @@ I'm a Computer Science student at the Federal University of Goiás (UFG), Brazil
 
 - **Software Development Internship**  
   Mobile development with React Native and Expo.
-
-- **Teaching Assistant — UFG**  
-  Introduction to Programming.
-
+  
 ---
 
 Always learning and building new projects.
