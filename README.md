@@ -8,7 +8,6 @@
 I'm a Computer Science student at the Federal University of Goiás (UFG), Brazil, with experience in mobile development and programming education.
 
 - Computer Science undergraduate at UFG.
-- Software Development Intern.
 - Teaching Assistant in Introduction to Programming.
 - Interested in Artificial Intelligence, Machine Learning and Computer Vision.
 - Currently developing my skills in software engineering and Python.
