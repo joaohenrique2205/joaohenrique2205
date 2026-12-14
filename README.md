@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**joaohenrique2205/joaohenrique2205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm João Henrique!
 
-Here are some ideas to get you started:
+**Computer Science Student | Software Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I'm a Computer Science student at the Federal University of Goiás (UFG), Brazil, with experience in mobile development and programming education.
+
+- Computer Science undergraduate at UFG.
+- Software Development Intern.
+- Teaching Assistant in Introduction to Programming.
+- Interested in Artificial Intelligence, Machine Learning and Computer Vision.
+- Currently developing my skills in software engineering and Python.
+
+## Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,java,js,react,git,github,vscode" />
+</p>
+
+## Areas of Interest
+
+- Software Engineering
+- Artificial Intelligence
+- Machine Learning
+- Computer Vision
+- Mobile Development
+
+## Experience & Education
+
+- **Federal University of Goiás (UFG)**  
+  Bachelor's Degree in Computer Science
+
+- **Software Development Internship**  
+  Mobile development with React Native and Expo.
+
+- **Teaching Assistant — UFG**  
+  Introduction to Programming.
+
+---
+
+Always learning and building new projects.
